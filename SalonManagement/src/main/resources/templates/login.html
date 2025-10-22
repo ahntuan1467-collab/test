@@ -1,0 +1,28 @@
+<!-- login.html -->
+<!doctype html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<meta charset="UTF-8">
+<head th:replace="fragments/header :: head"></head>
+<body>
+<div th:replace="fragments/header :: body"></div>
+
+<div class="login-page">
+    <div class="login-card">
+        <div class="logo-plate">
+            <h1 class="logo-text">Thẩm mỹ viện C1-TW</h1>
+        </div>
+
+        <form class="login-form" th:action="@{/api/auth/login}" method="post">
+            <label>Tên đăng nhập</label>
+            <input type="text" name="username" placeholder="Nhập tên đăng nhập..." required>
+
+            <label>Mật khẩu</label>
+            <input type="password" name="password" placeholder="Nhập mật khẩu..." required>
+
+            <button class="btn-primary" type="submit">ĐĂNG NHẬP</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
